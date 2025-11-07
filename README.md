@@ -1,4 +1,4 @@
- OnlineBookStore 
+<h2><b>OnlineBookStore</b></h2>  
 - User Login Credentials: (shashi/shashi)
 - Admin Login Credentials: (Admin/Admin)
 <hr>
